@@ -1,0 +1,19 @@
+CONVERSOR DE PARTIDAS — CRASH OF THE TITANS
+
+INICIO RÁPIDO
+1. Extrae todos los archivos de este ZIP en una carpeta.
+2. Haz doble clic en «Iniciar Conversor COTT.bat».
+3. Selecciona la tarjeta virtual de PCSX2 (.ps2).
+4. Elige la partida que quieres convertir.
+5. Selecciona la carpeta de guardados de CrashRecomp. El programa intentará encontrar la ubicación habitual automáticamente.
+6. Elige una ranura libre y pulsa «Convertir y guardar».
+7. Abre CrashRecomp y carga esa ranura.
+
+No necesita Python ni instalar programas. Mantén juntos el archivo BAT y el archivo PS1; abre solo el BAT.
+
+COMPATIBILIDAD
+- Crash of the Titans para PS2, edición europea SLES-54841, versión de guardado 85.
+- CrashRecomp, versión de guardado 83, con al menos una partida propia ya guardada para usar como referencia.
+- No convierte automáticamente partidas de otros juegos, regiones o versiones.
+
+El conversor solo lee la tarjeta PS2. Si una ranura de destino ya está ocupada y decides reemplazarla, crea primero una copia de seguridad automáticamente.

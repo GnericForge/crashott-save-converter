@@ -1,0 +1,20 @@
+# Datos aportados por los usuarios y resultados locales
+*.ps2
+*.psu
+*.xex
+*.iso
+*.rcf
+*.p3d
+*.header
+CrashOTT GameSlot */
+CrashOTT GameSlot *
+tarjeta-extraida/
+salida-nueva/
+userdata/
+work/
+*.log
+*.zip
+__pycache__/
+*.pyc
+Thumbs.db
+Desktop.ini
